@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b16">
+<title>CSS Cursors Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header"><a class="logo" href="#"><span>CSS</span> CURSORS</a><p>INTERACTIVE CURSOR REFERENCE</p></header>
+<main class="layout">
+  <section class="intro"><div><span class="eyebrow">CSS REFERENCE / 001</span><h1>Cursor <em>Gallery</em></h1><p>Explore every cursor style. Hover over a tile to preview it instantly.</p></div>
+    <div class="cursor-preview" id="preview"><span class="preview-dot"></span><span id="previewName">default</span><small>LIVE PREVIEW AREA</small></div>
+  </section>
+  <div class="toolbar"><div><strong id="totalCount">34</strong><span> CURSOR STYLES</span></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search cursor..." aria-label="Search cursor styles"></label></div>
+  <section id="grid" class="grid" aria-label="CSS cursor styles"></section>
+  <section class="custom">
+    <div><span class="eyebrow">CUSTOM POINTER</span><h2>Try a custom cursor URL</h2><p>Paste an image URL to preview a custom cursor.</p></div>
+    <div class="custom-form"><input id="customUrl" type="url" placeholder="https://example.com/cursor.png"><button id="applyCustom">Apply URL</button><button id="resetCustom" class="secondary">Reset</button></div>
+    <p class="custom-note" id="customMessage" role="status"></p>
+  </section>
+  <footer>PURE CSS · HTML · JAVASCRIPT <span>—</span> MOVE YOUR POINTER OVER ANY CARD</footer>
+</main>
+<script src="script.js"></script>
+</body></html>
